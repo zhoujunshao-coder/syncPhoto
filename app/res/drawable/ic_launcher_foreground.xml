@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:translateX="18"
+        android:translateY="18">
+        <!-- Photo Frame (72x72 safe zone) -->
+        <path
+            android:fillColor="#1976D2"
+            android:pathData="M64,8H8C3.58,8 0,11.58 0,16v48c0,4.42 3.58,8 8,8h56c4.42,0 8,-3.58 8,-8V16C72,11.58 68.42,8 64,8zM64,64H8V16h56V64z" />
+        <!-- Mountains in photo -->
+        <path
+            android:fillColor="#1976D2"
+            android:pathData="M16,56l12,-16 10,14 8,-12 12,14z" />
+        <!-- Sync Icon overlay -->
+        <path
+            android:fillColor="#43A047"
+            android:pathData="M72,48c0,13.25 -10.75,24 -24,24 -4.1,0 -7.95,-1.03 -11.31,-2.85l4.54,-4.54C43.34,65.65 45.6,66 48,66c9.94,0 18,-8.06 18,-18s-8.06,-18 -18,-18c-3.14,0 -6.08,0.82 -8.62,2.25l-4.54,-4.54C40.05,25.03 43.9,24 48,24c13.25,0 24,10.75 24,24z" />
+        <path
+            android:fillColor="#43A047"
+            android:pathData="M38,34l-8,-8l8,-8z" />
+        <path
+            android:fillColor="#43A047"
+            android:pathData="M58,62l8,8l-8,8z" />
+    </group>
+</vector>

@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Cloud Body -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M78,54c0,-11.05 -8.95,-20 -20,-20 -0.83,0 -1.63,0.06 -2.42,0.16C52.79,25.99 44.11,20 34,20c-11.05,0 -20,8.95 -20,20 0,0.83 0.06,1.63 0.16,2.42C6.99,45.21 1,53.89 1,64c0,11.05 8.95,20 20,20h50c11.05,0 20,-8.95 20,-20 0,-10.11 -5.99,-18.79 -13.16,-21.58C77.94,55.63 78,54.83 78,54z" />
+
+    <!-- Sync Arrow -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,42v6l-4,-4l4,-4v2c4.42,0 8,3.58 8,8c0,1.23 -0.34,2.39 -0.93,3.38l-1.46,-1.46C59.87,51.35 60,50.7 60,50c0,-3.31 -2.69,-6 -6,-6zM54,58c-4.42,0 -8,-3.58 -8,-8c0,-1.23 0.34,-2.39 0.93,-3.38l1.46,1.46C48.13,48.65 48,49.3 48,50c0,3.31 2.69,6 6,6v-2l4,4l-4,4v-2z" />
+
+</vector>
